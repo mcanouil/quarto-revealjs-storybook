@@ -23,10 +23,10 @@ website:
   repo-url: https://github.com/mcanouil/quarto-revealjs-storybook
   open-graph:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-storybook social card: the extension name and the \"format\" badge over the line \"A storytelling theme for engaging presentations\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-storybook: the name over the line 'Start Reveal.js decks from an old-paper template with storybook titles.', with the type format and revealjs under a thin line."
   twitter-card:
     image: assets/social/og-image.png
-    image-alt: "The quarto-revealjs-storybook social card: the extension name and the \"format\" badge over the line \"A storytelling theme for engaging presentations\", beside a dark code window showing slides.qmd."
+    image-alt: "Social card for quarto-revealjs-storybook: the name over the line 'Start Reveal.js decks from an old-paper template with storybook titles.', with the type format and revealjs under a thin line."
   repo-subdir: docs
   page-navigation: true
   # atelier defaults search to an overlay button in the navbar. With no navbar
