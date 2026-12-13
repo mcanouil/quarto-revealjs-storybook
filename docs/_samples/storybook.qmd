@@ -1,0 +1,24 @@
+---
+title: "The storybook theme"
+subtitle: "A storybook theme for talks"
+institute: "An institute"
+format:
+  storybook-revealjs:
+    output-file: storybook.html
+---
+
+# Chapter 1 {#chapter background-image="_extensions/local/storybook/background.jpg"}
+
+## A list, code, and a table {#content background-image="_extensions/local/storybook/background.jpg"}
+
+- A list item.
+- Another one.
+
+```r
+summary(cars)
+```
+
+| Speed | Distance |
+|------:|---------:|
+|     4 |        2 |
+|     7 |        4 |

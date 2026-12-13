@@ -56,6 +56,11 @@ The title slide already carries the shipped `cover.jpg` without your asking for 
 ```r
 summary(cars)
 ```
+
+| Speed | Distance |
+|------:|---------:|
+|     4 |        2 |
+|     7 |        4 |
 ````
 
 Nothing on a slide is marked up for the theme: headings, lists, code, and tables are styled as they come.

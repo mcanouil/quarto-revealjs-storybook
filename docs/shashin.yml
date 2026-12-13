@@ -1,0 +1,27 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-revealjs-storybook"
+inputs:
+  - _samples
+  - ../_extensions/storybook
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: storybook-revealjs-cover
+    source: _output/storybook.html
+    kind: revealjs
+    target: "#/title-slide"
+    viewport: {width: 1280, height: 720}
+  - name: storybook-revealjs-chapter
+    source: _output/storybook.html
+    kind: revealjs
+    target: "#/chapter"
+    viewport: {width: 1280, height: 720}
+  - name: storybook-revealjs-content
+    source: _output/storybook.html
+    kind: revealjs
+    target: "#/content"
+    viewport: {width: 1280, height: 720}
