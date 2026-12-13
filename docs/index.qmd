@@ -84,24 +84,24 @@ To add it to a presentation you already have:
 
 Not every talk is a report, and a default deck makes a told story look like one.
 
-`storybook` styles a Quarto presentation as a storybook instead: a script face on an illustrated cover, a double rule around every slide, and no slide numbers, progress bar, or menu to count down the pages.
+`storybook` styles a Quarto presentation as a storybook instead: a script face on a red leather cover, a double rule around every slide, and no slide numbers, progress bar, or menu to count down the pages.
 
 [See a deck built by this site](preview.html).
 
-![](preview.html){.embed-art loading="lazy" title="A deck in the storybook theme" style="--atelier-embed-art-ratio: 1.78;"}
+![](preview.html){.embed-art .nolightbox loading="lazy" fig-alt="The preview deck in the storybook theme, open on its title slide: the title in a gold script face on a red leather texture, inside a gold double rule." title="A deck in the storybook theme" style="--atelier-embed-art-ratio: 1.78;"}
 
-## What it looks like
+## See it in a deck
 
 Three slides of a deck built with the theme, and nothing else.
 Each picture is one slide, rendered with `storybook-revealjs`.
 
 ::: {layout-ncol=3}
 
-![The cover slide](assets/gallery/storybook-revealjs-cover.png){group="revealjs" fig-alt="An illustrated cover slide with the title and subtitle in a script face, framed by a double rule." width="1280" height="720" loading="lazy"}
+![The cover slide](assets/gallery/storybook-revealjs-cover.png){group="revealjs" fig-alt="The title slide on a dark red leather texture: the title 'The storybook theme' and the subtitle in a large gold script face, then the author, the institute and the date in a smaller hand, inside a thin gold double rule with the logo at the top right." width="1280" height="720" loading="lazy"}
 
-![A chapter slide](assets/gallery/storybook-revealjs-chapter.png){group="revealjs" fig-alt="A section slide titled Chapter 1 over the shipped background image, framed by a double rule." width="1280" height="720" loading="lazy"}
+![A chapter slide](assets/gallery/storybook-revealjs-chapter.png){group="revealjs" fig-alt="A section slide on a parchment texture with 'Chapter 1' centred, its first letter a large red ornamental capital, inside the gold double rule with the logo at the top right." width="1280" height="720" loading="lazy"}
 
-![A list and code](assets/gallery/storybook-revealjs-content.png){group="revealjs" fig-alt="A slide with a two-item list and an R code block over the shipped parchment background, framed by a double rule and with no slide number." width="1280" height="720" loading="lazy"}
+![A list, code, and a table](assets/gallery/storybook-revealjs-content.png){group="revealjs" fig-alt="A content slide on parchment headed 'A list, code, and a table' with a red ornamental capital A, a two-item list in a handwritten face, a dark one-line R code block, and a two-column table of speed and distance, with the footer centred under the double rule and no slide number." width="1280" height="720" loading="lazy"}
 
 :::
 

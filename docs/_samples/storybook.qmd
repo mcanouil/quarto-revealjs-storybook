@@ -9,7 +9,7 @@ format:
 
 # Chapter 1 {#chapter background-image="_extensions/local/storybook/background.jpg"}
 
-## A slide with a list and code {#content background-image="_extensions/local/storybook/background.jpg"}
+## A list, code, and a table {#content background-image="_extensions/local/storybook/background.jpg"}
 
 - A list item.
 - Another one.
@@ -17,3 +17,8 @@ format:
 ```r
 summary(cars)
 ```
+
+| Speed | Distance |
+|------:|---------:|
+|     4 |        2 |
+|     7 |        4 |
