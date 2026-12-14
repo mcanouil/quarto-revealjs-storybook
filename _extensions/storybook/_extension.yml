@@ -14,7 +14,9 @@ contributes:
         <a href="https://mickael.canouil.fr/">mickael.canouil.fr</a>
         |
         <a href = "https://creativecommons.org/licenses/by-sa/4.0/">License: CC-BY-SA-4.0</a>
-      logo: mcsb.svg
+      logo:
+        path: mcsb.svg
+        alt: "Hexagon sticker with the letters mc in gold on red, crossed by lightning."
       include-in-header: favicon.html
       title-slide-attributes:
         data-background-image: cover.jpg
