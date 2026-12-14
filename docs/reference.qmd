@@ -40,7 +40,7 @@ The format arrives with these already set, and each is an ordinary RevealJS or Q
 | `menu` | `false` |
 | `progress` | `false` |
 | `html-math-method` | `plain` |
-| `logo` | `mcsb.svg` |
+| `logo` | `mcsb.svg`, with alt text describing the logo. |
 | `footer` | A link to the theme author's site and to the CC BY-SA 4.0 licence. |
 
 : What the format sets before your front matter is read. {.striped .hover tbl-colwidths="[32,68]"}
