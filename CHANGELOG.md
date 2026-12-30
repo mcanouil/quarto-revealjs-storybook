@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 1.3.6 (2026-12-30)
+
 - fix: Give the slide logo alt text, so screen readers announce it. (#61)
 
 ## 1.3.5 (2026-11-17)
